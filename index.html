@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProChitex Lab | Research & Formulation</title>
+<style>
+:root{--purple:#65439a;--deep:#30204f;--lav:#eee7fb;--bg:#f8f6fc;--ink:#28213a;--muted:#716981;--green:#2f8064}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{background:linear-gradient(120deg,#30204f,#7454a8);color:white;padding:24px 5%;display:flex;justify-content:space-between;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{margin:0;font-size:28px}header p{margin:7px 0 0;color:#e7ddf8}
+.logo{font-size:42px}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:14px 5%;background:white;position:sticky;top:0;z-index:5;box-shadow:0 3px 12px #0001}
+nav button{border:0;border-radius:10px;padding:11px 16px;background:#eee7fb;color:var(--deep);font-weight:bold;cursor:pointer}nav button.active,button.primary{background:var(--purple);color:white}
+main{max-width:1200px;margin:24px auto;padding:0 18px}.page{display:none}.page.active{display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.card{background:white;border:1px solid #e7def4;border-radius:16px;padding:20px;box-shadow:0 5px 18px #3c235b0b;margin-bottom:16px}
+h2,h3{color:var(--deep);margin-top:0}.muted{color:var(--muted);font-size:13px;line-height:1.6}
+label{display:block;font-size:14px;font-weight:bold;margin:12px 0 6px}input,select,textarea{width:100%;border:1px solid #d8cce9;border-radius:9px;padding:10px;background:#fff;font:inherit;color:var(--ink)}textarea{min-height:80px}
+button{border:0;border-radius:9px;padding:10px 14px;cursor:pointer;font-weight:bold}.primary{margin-top:14px}.metric{background:var(--lav);border-radius:12px;padding:14px}.metric strong{font-size:24px;color:var(--purple);display:block}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:9px;border-bottom:1px solid #eee;text-align:right}th{color:var(--deep)}
+.notice{background:#fff7df;border:1px solid #f0dfaa;border-radius:12px;padding:14px;color:#6b5420;font-size:13px;line-height:1.6}
+.bottle-wrap{display:flex;justify-content:center;align-items:center;min-height:300px;background:linear-gradient(145deg,#f5efff,#e3d7fa);border-radius:18px}
+.bottle{width:155px;height:245px;border-radius:30px 30px 25px 25px;background:linear-gradient(90deg,#ddd 0%,#fff 20%,#f9f6ff 70%,#cfc5e4 100%);box-shadow:12px 16px 22px #4b32642b;position:relative;border:1px solid #c9bedb}
+.pump{width:62px;height:44px;background:#eee;border:1px solid #bbb;border-radius:10px 10px 4px 4px;position:absolute;top:-48px;left:46px}.pump:before{content:"";position:absolute;width:38px;height:14px;background:#ddd;top:-12px;left:12px;border-radius:5px}
+.labelbox{position:absolute;top:66px;left:8px;right:8px;height:135px;background:linear-gradient(#eee7fb,#d7c6f1);border-radius:9px;text-align:center;padding:13px 5px;color:#43286f}
+.labelbox b{font-size:20px;display:block;margin:7px}.labelbox small{font-size:10px}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:12px}
+</style></head>
+<body>
+<header><div><h1>🧪 ProChitex Lab</h1><p>مساحة بحث وتطوير تركيبة Chitosan + Egyptian Propolis Film-Forming Spray</p></div><div class="logo">🧴</div></header>
+<nav>
+<button class="active" onclick="showPage('home',this)">الرئيسية</button>
+<button onclick="showPage('form',this)">مصمم التركيبة</button>
+<button onclick="showPage('calc',this)">الحاسبة الكيميائية</button>
+<button onclick="showPage('qc',this)">الثبات والجودة</button>
+<button onclick="showPage('eff',this)">سجل الفعالية</button>
+<button onclick="showPage('proto',this)">Prototype المنتج</button>
+<button onclick="showPage('data',this)">التقارير والبيانات</button>
+</nav>
+<main>
+<section id="home" class="page active">
+<div class="notice">نسخة بحثية أولية: التطبيق يحسب القيم التي تدخلينها ويسجل النتائج، لكنه لا يحدد تركيزًا علاجيًا أو يثبت سلامة أو فعالية المنتج. اعتمدي القيم التجريبية على مراجع علمية وموافقة المشرف.</div>
+<div class="grid" style="margin-top:16px">
+<div class="card"><h3>🧴 تطوير التركيبة</h3><p>حساب كمية الشيتوزان ومستخلص البروبوليس حسب التركيز وحجم الـ batch.</p></div>
+<div class="card"><h3>🧮 حسابات كيميائية</h3><p>Percent concentration، التخفيف، وتكبير أو تصغير حجم التحضير.</p></div>
+<div class="card"><h3>🧪 Quality & Stability</h3><p>تسجيل pH واللزوجة والمظهر وقابلية الرش وملاحظات ظروف التخزين.</p></div>
+<div class="card"><h3>🔬 Efficacy Log</h3><p>حفظ بيانات الاختبارات والميكروب وطريقة الاختبار والنتيجة والـ controls.</p></div>
+</div><div class="card"><h3>سير العمل المقترح</h3><p>تصميم تركيبة ← حساب الكميات ← تحضير تحت إشراف المختبر ← اختبارات الجودة والثبات ← تسجيل الفعالية ← مقارنة التركيبات وتصدير البيانات.</p></div>
+</section>
+<section id="form" class="page">
+<div class="card"><h2>Formulation Designer | مصمم التركيبة</h2>
+<div class="grid"><div><label>اسم / كود التركيبة</label><input id="fname" value="Trial F-01">
+<label>حجم التحضير النهائي (mL)</label><input id="batch" type="number" min="1" value="100">
+<label>Chitosan (% w/v)</label><input id="ch" type="number" min="0" step="0.01" value="0">
+<label>Propolis extract (% v/v)</label><input id="pr" type="number" min="0" step="0.01" value="0">
+<label>ملاحظات ومكونات أخرى</label><textarea id="fnotes">Solvent/excipients: to be determined</textarea>
+<button class="primary" onclick="calcForm()">احسبي التركيبة واحفظيها</button></div>
+<div class="metric"><h3>النتيجة الحسابية</h3><p>كتلة الشيتوزان</p><strong id="chout">— g</strong><p>حجم مستخلص البروبوليس</p><strong id="prout">— mL</strong><p class="muted">الحساب على أساس % w/v للشيتوزان و% v/v للمستخلص. المذيب يُستكمل إلى الحجم النهائي وفق طريقة التحضير المعتمدة.</p></div></div>
+<div id="formmsg"></div></div>
+</section>
+<section id="calc" class="page">
+<div class="card"><h2>الحاسبة الكيميائية</h2><label>نوع الحساب</label><select id="cmode" onchange="calcMode()"><option value="percent">كمية من تركيز %</option><option value="dilute">تخفيف C₁V₁ = C₂V₂</option><option value="scale">تكبير Batch</option></select>
+<div id="calcfields"></div><button class="primary" onclick="runCalc()">احسبي</button><div class="metric" style="margin-top:15px"><strong id="calcresult">النتيجة تظهر هنا</strong></div></div>
+</section>
+<section id="qc" class="page">
+<div class="card"><h2>Stability & Quality Control</h2><div class="grid">
+<div><label>Sample / formulation ID</label><input id="qsample" value="Trial F-01"><label>تاريخ الملاحظة</label><input id="qdate" type="date"><label>pH (measured)</label><input id="qph" type="number" step="0.1"><label>اللزوجة</label><input id="qvis" type="number" step="0.1"><label>وحدة اللزوجة</label><select id="qunit"><option>cP</option><option>mPa·s</option><option>Other</option></select></div>
+<div><label>Sprayability</label><select id="qspray"><option>Not tested</option><option>Good</option><option>Fair</option><option>Poor</option><option>Clogging observed</option></select><label>Appearance</label><select id="qappear"><option>Not assessed</option><option>No visible change</option><option>Color change</option><option>Precipitation / separation</option><option>Other change</option></select><label>مدة / نقطة الاختبار</label><input id="qtime" placeholder="مثلاً: اليوم 7"><label>ملاحظات وظروف التخزين</label><textarea id="qnotes"></textarea></div></div><button class="primary" onclick="saveQC()">حفظ الملاحظة</button></div>
+</section>
+<section id="eff" class="page">
+<div class="card"><h2>Antimicrobial Efficacy Research Log</h2><div class="grid">
+<div><label>Sample ID</label><input id="esample" value="Trial F-01"><label>Test organism / strain</label><input id="eorg" placeholder="كما هو محدد في بروتوكول المختبر"><label>طريقة الاختبار</label><select id="emethod"><option>Not selected</option><option>Agar diffusion</option><option>MIC / broth method</option><option>Other</option></select></div>
+<div><label>النتيجة المقاسة والوحدة</label><input id="eres" placeholder="مثلاً: inhibition zone (mm)"><label>Controls / reference</label><input id="econtrol"><label>البروتوكول والتكرارات والملاحظات</label><textarea id="enotes"></textarea></div></div><button class="primary" onclick="saveEff()">حفظ سجل الفعالية</button><p class="muted">التسجيل فقط؛ التطبيق لا يعطي تعليمات التعامل مع الميكروبات ولا يفسر النتيجة كعلاج سريري.</p></div>
+</section>
+<section id="proto" class="page">
+<div class="grid"><div class="card"><h2>Product Prototype | تصور العبوة</h2><div class="bottle-wrap"><div class="bottle"><div class="pump"></div><div class="labelbox"><span>🌿</span><b id="brandname">ProChitex</b>Film-Forming Spray<small>Chitosan + Egyptian Propolis</small><hr><small>Research concept • 50 mL</small></div></div></div><p class="muted">تصميم توضيحي مبدئي للعبوة، وليس ملصقًا نهائيًا أو منتجًا مثبت السلامة.</p></div>
+<div class="card"><h2>تخصيص شكل المنتج</h2><label>اسم العلامة</label><input id="brand" value="ProChitex" oninput="document.getElementById('brandname').textContent=this.value"><label>حجم العبوة المفاهيمي</label><select id="bsize"><option>30 mL</option><option selected>50 mL</option><option>100 mL</option></select><label>Tagline</label><input value="Researching a protective film"><label>ملاحظات التصميم والتغليف</label><textarea>Spray pump, label, packaging compatibility — pending testing.</textarea></div></div>
+</section>
+<section id="data" class="page">
+<div class="card"><h2>التقارير والبيانات</h2><p>التركيبات المحفوظة</p><div id="formtable"></div><p>سجلات الاختبارات</p><div id="testtable"></div><button class="primary" onclick="downloadData()">تحميل تقرير JSON</button><button onclick="downloadCSV()">تحميل التركيبات CSV</button><button onclick="clearData()">مسح البيانات المحفوظة</button><p class="muted">تُحفظ البيانات محليًا في المتصفح الحالي. صدّري نسخة احتياطية بانتظام.</p></div></section>
+</main><footer>ProChitex Lab • Research prototype • Not a medical treatment or validated product</footer>
+<script>
+let formulas=JSON.parse(localStorage.getItem('px_formulas')||'[]'), tests=JSON.parse(localStorage.getItem('px_tests')||'[]');
+function showPage(id,b){document.querySelectorAll('.page').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('active'));b.classList.add('active');if(id==='data')renderData();if(id==='calc')calcMode()}
+function calcForm(){let v=+batch.value,c=+ch.value,p=+pr.value;if(v<=0||c<0||p<0){formmsg.textContent='راجعي المدخلات';return}let cg=c*v/100,pm=p*v/100;chout.textContent=cg.toFixed(4)+' g';prout.textContent=pm.toFixed(4)+' mL';formulas.push({date:new Date().toISOString().slice(0,10),name:fname.value,batch_mL:v,chitosan_pct_wv:c,chitosan_g:cg,propolis_pct_vv:p,propolis_mL:pm,notes:fnotes.value});localStorage.setItem('px_formulas',JSON.stringify(formulas));formmsg.innerHTML='<div class="notice">تم الحساب والحفظ محليًا. القيم الحسابية لا تعني صلاحية التركيبة أو أمانها أو فعاليتها.</div>'}
+function calcMode(){let m=cmode.value;calcfields.innerHTML=m==='percent'?'<label>Concentration (%)</label><input id="x1" type="number" value="1"><label>Final volume (mL)</label><input id="x2" type="number" value="100"><label>Basis</label><select id="xb"><option>w/v → g</option><option>v/v → mL</option></select>':m==='dilute'?'<label>Stock C₁</label><input id="x1" type="number" value="10"><label>Target C₂</label><input id="x2" type="number" value="1"><label>Final volume V₂ (mL)</label><input id="x3" type="number" value="100">':'<label>Original batch (mL)</label><input id="x1" type="number" value="100"><label>New batch (mL)</label><input id="x2" type="number" value="250">'}
+function runCalc(){let m=cmode.value,a=+x1.value,b=+x2.value;if(m==='percent')calcresult.textContent=(a*b/100).toFixed(4)+' '+(xb.value.startsWith('w/v')?'g':'mL');else if(m==='dilute'){let v=+x3.value;if(a<=0||b<=0||b>a){calcresult.textContent='Target C₂ must be ≤ stock C₁';return}let stock=b*v/a;calcresult.textContent='Stock V₁ = '+stock.toFixed(4)+' mL; diluent approximately '+(v-stock).toFixed(4)+' mL, then bring to final volume.'}else calcresult.textContent='Scale factor = '+(b/a).toFixed(4)+'×'}
+function saveQC(){tests.push({type:'QC',sample:qsample.value,date:qdate.value,pH:qph.value,viscosity:qvis.value,unit:qunit.value,sprayability:qspray.value,appearance:qappear.value,timepoint:qtime.value,notes:qnotes.value});localStorage.setItem('px_tests',JSON.stringify(tests));alert('تم حفظ سجل QC')}
+function saveEff(){tests.push({type:'Efficacy',sample:esample.value,organism:eorg.value,method:emethod.value,result:eres.value,controls:econtrol.value,notes:enotes.value,date:new Date().toISOString().slice(0,10)});localStorage.setItem('px_tests',JSON.stringify(tests));alert('تم حفظ سجل الفعالية')}
+function renderData(){formtable.innerHTML=formulas.length?'<table><tr><th>الاسم</th><th>Batch mL</th><th>Chitosan g</th><th>Propolis mL</th><th>التاريخ</th></tr>'+formulas.map(f=>`<tr><td>${f.name}</td><td>${f.batch_mL}</td><td>${f.chitosan_g}</td><td>${f.propolis_mL}</td><td>${f.date}</td></tr>`).join('')+'</table>':'لا توجد تركيبات محفوظة';testtable.innerHTML=tests.length?'<table><tr><th>النوع</th><th>Sample</th><th>التاريخ</th><th>النتيجة / الملاحظات</th></tr>'+tests.map(t=>`<tr><td>${t.type}</td><td>${t.sample||''}</td><td>${t.date||''}</td><td>${t.result||t.appearance||''} ${t.notes||''}</td></tr>`).join('')+'</table>':'لا توجد سجلات اختبار'}
+function downloadData(){let blob=new Blob([JSON.stringify({formulas,tests},null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='ProChitex_lab_data.json';a.click()}
+function downloadCSV(){let rows=[['name','batch_mL','chitosan_pct_wv','chitosan_g','propolis_pct_vv','propolis_mL','date'],...formulas.map(f=>[f.name,f.batch_mL,f.chitosan_pct_wv,f.chitosan_g,f.propolis_pct_vv,f.propolis_mL,f.date])];let csv=rows.map(r=>r.join(',')).join('\n'),a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='ProChitex_formulations.csv';a.click()}
+function clearData(){if(confirm('متأكدة من مسح البيانات المحلية؟')){formulas=[];tests=[];localStorage.removeItem('px_formulas');localStorage.removeItem('px_tests');renderData()}}
+calcMode();if(!qdate.value)qdate.value=new Date().toISOString().slice(0,10);
+</script></body></html>
